@@ -1,0 +1,2 @@
+- Implement NotFound.tsx
+- added route on App.tsx
