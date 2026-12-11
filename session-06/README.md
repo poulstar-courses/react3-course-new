@@ -1,0 +1,2 @@
+- Implement Blog.tsx
+- Add /blog route to App.tsx
