@@ -1,0 +1,2 @@
+- Implement About.tsx
+- Added on route: App.tsx
