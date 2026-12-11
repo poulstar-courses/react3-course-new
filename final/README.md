@@ -1,2 +1,1 @@
-- Implement /context/CartContext.tsx, Cart.tsx
-- updated ShopPage.tsx, index.ts, ProductCard.tsx
+Added vercel.json for deployment
