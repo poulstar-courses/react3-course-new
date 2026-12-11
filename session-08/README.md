@@ -1,0 +1,3 @@
+- Implement BlogPage.tsx
+- Add /blog/:id route on App.tsx
+- move Blog type into types/index.ts from Blog.tsx

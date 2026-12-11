@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #24342d;
+  --color-forest: #354a3e;
+}
