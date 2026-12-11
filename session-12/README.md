@@ -1,0 +1,2 @@
+- Implement Auth.tsx and Protected.tsx
+- added to routes on App.tsx /auth and /protected
