@@ -1,0 +1,2 @@
+- Implement /context/CartContext.tsx, Cart.tsx
+- updated ShopPage.tsx, index.ts, ProductCard.tsx
