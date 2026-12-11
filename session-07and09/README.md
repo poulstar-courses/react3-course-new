@@ -1,0 +1,4 @@
+- Implement ProductList.tsx, ProductCard.tsx and Loading.tsx
+- Implement useFetch.ts
+- types/index.ts -> Product
+- Add ProductList.tsx into Home
