@@ -1,0 +1,2 @@
+- Implement Shop.tsx
+- Added route to App.tsx
