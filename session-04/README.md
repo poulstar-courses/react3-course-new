@@ -1,0 +1,2 @@
+- Implement Contact.tsx page
+- Added to route on App.tsx
