@@ -1,0 +1,3 @@
+- implement Hero.tsx, Button.tsx and Banner.tsx
+- Add Hero.tsx into Home.tsx
+- Add Banner.tsx into Contact.tsx and About.tsx
