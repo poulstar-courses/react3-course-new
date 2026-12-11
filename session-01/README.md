@@ -1,0 +1,5 @@
+- initial project
+- npm create vite@8 ./
+- npm i react-router tailwindcss @tailwindcss/vite react-icons swiper
+- routing on App.tsx, /layouts/AppLayout.tsx, /pages/Home.tsx
+- config tailwindcss
