@@ -1,0 +1,2 @@
+- Implement Footer.tsx
+- added to AppLayout.tsx
