@@ -1,0 +1,2 @@
+- Implement Info.tsx
+- Added Home.tsx
