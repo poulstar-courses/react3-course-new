@@ -1,2 +1,3 @@
 - Implement Header.tsx and Container.tsx
 - update AppLayout.tsx
+- add colors to index. css
